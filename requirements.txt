@@ -1,0 +1,11 @@
+pandas
+numpy
+altair
+scikit-learn>=1.2
+scipy
+ipywidgets
+ipython
+openpyxl
+xlrd
+lxml
+jupyter
